@@ -13,7 +13,7 @@ Timer de treino HIIT/Tabata para **Android, iPhone, tablet e navegador**.
 
 ## iPhone (Safari)
 
-**https://pristine-grid-ws4g3d4.shipstatic.com**
+**https://pulsing-beam-h4qd2md.shipstatic.com**
 
 1. Abra no **Safari**.  
 2. Desative o **mute lateral** se quiser alertas sonoros.  
@@ -30,7 +30,7 @@ Timer de treino HIIT/Tabata para **Android, iPhone, tablet e navegador**.
 
 Se der erro de pacote/assinatura: desinstale o app antigo e instale de novo.
 
-Página de download: https://pristine-grid-ws4g3d4.shipstatic.com/baixar.html
+Página de download: https://pulsing-beam-h4qd2md.shipstatic.com/baixar.html
 
 ## Novidades 1.5.18
 
