@@ -30,7 +30,7 @@ Timer de treino HIIT/Tabata para **Android, iPhone, tablet e navegador**.
 
 Se der erro de pacote/assinatura: desinstale o app antigo e instale de novo.
 
-Página de download: https://hazy-repeater-3ez77q2.shipstatic.com/baixar.htmlhttps://hazy-repeater-3ez77q2.shipstatic.com/baixar.html
+Página de download: https://hazy-repeater-3ez77q2.shipstatic.com/baixar.html
 
 ## Novidades 1.5.18
 
